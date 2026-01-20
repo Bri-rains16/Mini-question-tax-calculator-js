@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <title> Tax Detail of Salaryman</title>
+        <link rel="stylesheet" href="stylishsalaryman.css">
+    </head>
+    <body>
+        <h1>Tax Calculator</h1>
+        <form>
+            Name: <input type="text" id="name" required><br><br>
+            Personal id: <input type="number" id="pid" required><br><br>
+            Salary range:
+            <select id="SalaryRange" required>
+                <option value="salary range">Select Salary range</option>
+                <option value="12" id="">Less than 13LPA</option>
+                <option value="15" id="">Between 13LPA & 20LPA</option>
+                <option value="25" id="">Between 20LPA & 30LPA</option>
+                <option value="35" id="">More than 30LPA</option>
+            </select>
+            <br><br>
+            <button type ="button" onclick="taxcalc()">Submit</button>
+        </form>
+        <h2 id="result"></h2>
+        <script src="taxcalc.js"></script>
+    </body>
+</html>
